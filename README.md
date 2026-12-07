@@ -52,13 +52,6 @@ DC-LSTM
 
 
 
-FM2
-
-├── model\_training\_code.py
-
-└── model\_inference\_code.py
-
-
 
 FiLM-LSTM
 
@@ -82,6 +75,13 @@ PhyLSTM
 
 └── model\_inference\_code.py
 
+
+
+FM2
+
+├── model\_training\_code.py
+
+└── model\_inference\_code.py
 
 
 The five model folders correspond to the four model variants used in the manuscript. Each model folder contains one training script and one inference script.
