@@ -38,13 +38,21 @@ The `Code` folder contains all model training and inference scripts. It is divid
 
 
 
-Each of these folders contains four model folders:
+Each of these folders contains five model folders:
 
 
 
 
 
 DC-LSTM
+
+├── model\_training\_code.py
+
+└── model\_inference\_code.py
+
+
+
+FM2
 
 ├── model\_training\_code.py
 
@@ -76,7 +84,7 @@ PhyLSTM
 
 
 
-The four model folders correspond to the four model variants used in the manuscript. Each model folder contains one training script and one inference script.
+The five model folders correspond to the four model variants used in the manuscript. Each model folder contains one training script and one inference script.
 
 
 
